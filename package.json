@@ -1,0 +1,18 @@
+{
+  "name": "fundacion-proteger",
+  "version": "1.0.0",
+  "description": "Sistema Fundaci\u00f3n Proteger - Node.js + SQLite (Pacientes, Historia Cl\u00ednica, Turnos, Inventario, Gastos, Libro Diario, Libro Balance).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js",
+    "initdb": "node scripts/initdb.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "express-session": "^1.17.3",
+    "multer": "^1.4.5-lts.1",
+    "sqlite3": "^5.1.7"
+  }
+}
